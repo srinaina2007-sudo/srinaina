@@ -1,5 +1,5 @@
 # 💫 About Me:
-🚀 IT Student | AI/ML Enthusiast.<br>💻 Building with Python, AI & Web Technologies.<br>🌱 Continuously Learning and Growing.<br>Building Projects and Preparing for Tech Careers .<br>Looking for internship and placement opportunities.
+🚀 AI/ML Enthusiast.<br>💻 Building with Python, AI & Web Technologies.<br>🌱 Continuously Learning and Growing.<br>Building Projects and Preparing for Tech Careers .<br>Looking for internship and placement opportunities.
 
 
 ## 🌐 Socials:
